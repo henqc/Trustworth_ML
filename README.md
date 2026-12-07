@@ -41,4 +41,4 @@ All read the frozen main grid in `results/main/`; none reruns it. Consolidated f
 - `python src/isolating_ablation.py`: isolating dependency ablation on Adult RF → `results/isolating_ablation/`
 - `python src/analyze_failures_fixed.py`: Adult evaluation-neighborhood variance and weighted MSE → `results/failure_analysis/`
 
-AI assistance: Claude was used for this project.
+## AI assistance: Claude was used for this project.
