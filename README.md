@@ -40,3 +40,5 @@ All read the frozen main grid in `results/main/`; none reruns it. Consolidated f
 - `python src/min_samples_leaf_experiment.py [dataset]` (35 min on Adult, 14 min with `synthetic_dep`): forest leaf-size sweep, dependency-aware vs training neighbors → `results/min_samples_leaf[_dataset]/`
 - `python src/isolating_ablation.py`: isolating dependency ablation on Adult RF → `results/isolating_ablation/`
 - `python src/analyze_failures_fixed.py`: Adult evaluation-neighborhood variance and weighted MSE → `results/failure_analysis/`
+
+AI assistance: Claude was used for this project.
